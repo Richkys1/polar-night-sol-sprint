@@ -1,8 +1,8 @@
 # Polar Night SOL Sprint
 
-![strategy: buy the dip, scaled](https://img.shields.io/badge/strategy-buy_the_dip%2C_scaled-1f6feb)
-![bars: hourly Solana](https://img.shields.io/badge/bars-hourly_Solana-9945FF)
-![mode: paper only](https://img.shields.io/badge/mode-paper_only-2ea043)
+![make.fun bounty](https://make.fun/badge/u-gentle-badger-68-polar-night-sol-c2a96242.svg)
+![rank](https://make.fun/badge/u-gentle-badger-68-polar-night-sol-c2a96242/Richkys1/polar-night-sol-sprint/rank.svg)
+![reward](https://make.fun/badge/u-gentle-badger-68-polar-night-sol-c2a96242/Richkys1/polar-night-sol-sprint/reward.svg)
 
 A small paper-trading bot for make.fun's
 [Polar Night SOL Hourly Sprint](https://make.fun/c/u-gentle-badger-68-polar-night-sol-c2a96242)
